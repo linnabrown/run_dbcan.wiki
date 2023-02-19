@@ -1,3 +1,7 @@
+- V3.0.7 
+1. 3.0.7 Fix the bug in cgc_parser.py.
+2. hmmdb, cazydb, tf-1, tf-2, stp and tcdb are updated.
+
 - V3.0.6 We now create the bioconda version. To old users, please run `conda install dbcan -c bioconda` for update from now on. To new users, please follow the installation instruction below.
     1. 
     ```
